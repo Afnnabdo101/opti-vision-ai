@@ -98,6 +98,12 @@ flowchart LR
     H --> I([Client report])
 ```
 
+## Technology and implementation
+
+- **Machine learning and computer vision:** Python.
+- **Application implementation:** Flutter.
+- This milestone contains documentation and visual concepts; executable Python and Flutter modules are planned next.
+
 ## Repository map
 
 ```text
@@ -105,8 +111,9 @@ assets/       brand mark, visuals, animations, and editable diagrams
 docs/         product and technical direction
 src/          reserved modules for the executable implementation
 tests/        reserved validation space
-README.md     English project presentation
-README_AR.md  Arabic project presentation
+README.md     Arabic default presentation
+README_EN.md  English presentation
+README_AR.md  Arabic compatibility copy
 ```
 
 No empty feature files are presented as completed code. The source folders will receive implementation modules as they are built.

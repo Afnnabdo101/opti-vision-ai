@@ -20,6 +20,8 @@
 
 الصور والواجهات داخل المستودع **تصورات تصميمية**. الاستدلال من الكاميرا، والتحقق السريري، وتفسير الوصفات فعليًا، وتجربة النظارات الحية ليست منفذة بعد.
 
+<img src="assets/icons/report.gif" width="54" alt="أيقونة القسم">
+
 ## المجالات الرئيسية
 
 - قياس المسافة بين الحدقتين وارتفاع القطعة.
@@ -31,11 +33,15 @@
 
 ![تصور القياسات البصرية](assets/illustrations/optical-measurements.png)
 
+<img src="assets/icons/frames.gif" width="54" alt="أيقونة القسم">
+
 ## هوية الواجهة
 
 ![تصور لوحة التحكم](assets/screenshots/dashboard-concept.png)
 
 تعتمد الهوية على الكحلي الطبي `#071A2B`، والسماوي `#58E6F2`، والبنفسجي البصري `#8F7CFF`، والنعناعي `#B8F28B`، ولمسة برتقالية `#FFB86B`. تستخدم الحركة لإظهار التركيز والتقدم وتغير الحالة فقط.
+
+<img src="assets/icons/measurement.gif" width="54" alt="أيقونة القسم">
 
 ## بنية النظام
 
@@ -56,17 +62,23 @@ flowchart TD
 
 المصدر القابل للتعديل: [`assets/diagrams/system-architecture.mmd`](assets/diagrams/system-architecture.mmd).
 
+<img src="assets/icons/prescription.gif" width="54" alt="أيقونة القسم">
+
 ## القياسات والوصفة
 
 تمثل PD المسافة بين الحدقتين، بينما يمثل Segment Height مرجع الارتفاع من قاعدة الإطار إلى مركز الحدقة. تعتمد القيم على طريقة القياس والإطار المختار.
 
 يدعم النموذج المخطط قيم Sphere وCylinder وAxis وAddition، مع فصل العين اليمنى عن اليسرى، ثم عرض القيم بعد توحيدها قبل التوصية.
 
+<img src="assets/icons/lens.gif" width="54" alt="أيقونة القسم">
+
 ## العدسات وتجربة النظارات
 
 تجمع التوصية المستقبلية بين معامل الانكسار والسماكة والطلاءات وأبعاد الإطار والاستخدام. أما تجربة النظارات فتعتمد على معالم الوجه وهندسة الإطار لضبط موضع المعاينة.
 
 ![تصور تجربة النظارات](assets/illustrations/virtual-try-on.png)
+
+<img src="assets/icons/measurement.gif" width="54" alt="أيقونة القسم">
 
 ## الرسوم المتحركة
 
@@ -76,20 +88,18 @@ flowchart TD
 
 هذه الحركات خفيفة ومتوافقة مع README في GitHub، ولا تعتمد على JavaScript أو CSS داخل Markdown.
 
-## الأيقونات المتحركة
-
-<div align="center">
-
-<img src="assets/icons/measurement.gif" width="86" alt="أيقونة القياس"> <img src="assets/icons/prescription.gif" width="86" alt="أيقونة الوصفة"> <img src="assets/icons/lens.gif" width="86" alt="أيقونة العدسات"> <img src="assets/icons/frames.gif" width="86" alt="أيقونة الإطارات"> <img src="assets/icons/report.gif" width="86" alt="أيقونة التقرير">
-
-</div>
-
-المصادر الثابتة بصيغة SVG موجودة داخل [`assets/icons`](assets/icons/README.md).
+<img src="assets/icons/report.gif" width="54" alt="أيقونة القسم">
 
 ## رحلة المستخدم
 
+<div align="center">
+
+<img src="assets/diagrams/user-journey.png" alt="مخطط رحلة المستخدم في OPTI VISION AI" width="620">
+
+</div>
+
 ```mermaid
-flowchart LR
+flowchart TD
     A([بدء]) --> B[التقاط الوجه]
     B --> C[قياس PD و Segment Height]
     C --> D[إدخال وصفة النظر]
@@ -98,28 +108,31 @@ flowchart LR
     F --> G[اقتراح الإطارات]
     G --> H[تجربة افتراضية]
     H --> I([تقرير العميل])
-
-    classDef start fill:#58E6F2,stroke:#071A2B,color:#071A2B,stroke-width:2px;
-    classDef measure fill:#8F7CFF,stroke:#071A2B,color:#fff,stroke-width:2px;
-    classDef analyze fill:#B8F28B,stroke:#071A2B,color:#071A2B,stroke-width:2px;
-    classDef choice fill:#FFB86B,stroke:#071A2B,color:#071A2B,stroke-width:2px;
-    class A,I start;
-    class B,C measure;
-    class D,E analyze;
-    class F,G,H choice;
 ```
 
-المخطط أعلاه هو رسم سير عمل قابل للتعديل، وليس لقطة شاشة. مصدره: [`assets/diagrams/user-journey.mmd`](assets/diagrams/user-journey.mmd).
+المخطط ظاهر كصورة كبيرة لسهولة المشاهدة، ومصدره القابل للتعديل هو [`assets/diagrams/user-journey.mmd`](assets/diagrams/user-journey.mmd).
+
+## التقنية والتنفيذ
+
+<img src="assets/icons/prescription.gif" width="54" alt="أيقونة التعلم الآلي">
+
+- **التعلم الآلي والرؤية الحاسوبية:** Python، مع مسار مخصص لمعالجة الصور وتحليل معالم الوجه والقياسات.
+- **تطبيق التنفيذ:** Flutter لبناء تطبيق الهاتف والواجهات وتجربة المستخدم.
+- **حدود المرحلة الحالية:** المستودع يحتوي الآن على التوثيق والتصورات البصرية. وحدات Python وتطبيق Flutter التنفيذية ستُبنى في المرحلة التالية، لذلك لا تعرض الواجهات الحالية كوظائف مكتملة.
+
+المتطلبات الأولية لطبقة Python موجودة في [`requirements.txt`](requirements.txt)، ووصف حدود كل طبقة في [`docs/technology-stack.md`](docs/technology-stack.md).
 
 ## هيكل المستودع
 
 ```text
 assets/       الشعار والصور والرسوم المتحركة ومصادر المخططات
 docs/         وثائق المنتج والاتجاه التقني
-src/          مجلدات التنفيذ المخطط لها
+ml/           طبقة التعلم الآلي المخطط تنفيذها بلغة Python
+app/          تطبيق الهاتف المخطط تنفيذه باستخدام Flutter
+src/          وحدات المجال المشتركة
 tests/        مساحة الاختبارات المستقبلية
-README.md     العرض الإنجليزي
-README_AR.md  العرض العربي
+README.md    العرض العربي الافتراضي
+README_EN.md العرض الإنجليزي
 ```
 
 ## التشغيل
@@ -129,7 +142,7 @@ git clone https://github.com/Afnnabdo101/opti-vision-ai.git
 cd opti-vision-ai
 ```
 
-هذه المرحلة مستودع توثيق وتصميم واجهة.
+هذه المرحلة مستودع توثيق وتصميم واجهة. التنفيذ المستهدف هو Python للتعلم الآلي وFlutter للتطبيق.
 
 ## الفريق والتواصل
 
