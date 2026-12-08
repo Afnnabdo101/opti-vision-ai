@@ -1,3 +1,4 @@
-# Brand mark
+# هوية OPTI VISION AI
 
-The mark combines an optical lens, pupil alignment, and measurement crosshairs.
+- `opti-vision-mark.svg`: الشعار الثابت القابل للتعديل.
+- `opti-vision-animated.gif`: نسخة متحركة للظهور في رأس README، بحركة نبض ضوئية خفيفة.

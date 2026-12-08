@@ -1,6 +1,6 @@
 <div dir="rtl" align="center">
 
-<img src="assets/logo/opti-vision-mark.svg" width="112" alt="شعار OPTI VISION AI">
+<img src="assets/logo/opti-vision-animated.gif" width="112" alt="شعار OPTI VISION AI">
 
 # OPTI VISION AI
 
@@ -99,6 +99,7 @@ flowchart TD
 </div>
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#071A2B","primaryColor":"#8F7CFF","primaryTextColor":"#FFFFFF","primaryBorderColor":"#58E6F2","lineColor":"#58E6F2","secondaryColor":"#B8F28B","tertiaryColor":"#FFB86B"}}}%%
 flowchart TD
     A([بدء]) --> B[التقاط الوجه]
     B --> C[قياس PD و Segment Height]

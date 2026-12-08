@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo/opti-vision-mark.svg" width="112" alt="OPTI VISION AI mark">
+<img src="assets/logo/opti-vision-animated.gif" width="112" alt="OPTI VISION AI mark">
 
 # OPTI VISION AI
 
