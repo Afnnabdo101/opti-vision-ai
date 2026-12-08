@@ -1,7 +1,18 @@
-flowchart TD
-  S[Start] --> M[Measure PD and segment height]
-  M --> P[Enter or scan prescription]
-  P --> L[Compare lens options]
-  L --> F[Explore frame suggestions]
-  F --> V[Preview virtual try-on]
-  V --> R[Export client report]
+flowchart LR
+    A([بدء]) --> B[التقاط الوجه]
+    B --> C[قياس PD و Segment Height]
+    C --> D[إدخال وصفة النظر]
+    D --> E[تحليل SPH / CYL / AXIS / ADD]
+    E --> F[مقارنة العدسات]
+    F --> G[اقتراح الإطارات]
+    G --> H[تجربة افتراضية]
+    H --> I([تقرير العميل])
+
+    classDef start fill:#58E6F2,stroke:#071A2B,color:#071A2B,stroke-width:2px;
+    classDef measure fill:#8F7CFF,stroke:#071A2B,color:#fff,stroke-width:2px;
+    classDef analyze fill:#B8F28B,stroke:#071A2B,color:#071A2B,stroke-width:2px;
+    classDef choice fill:#FFB86B,stroke:#071A2B,color:#071A2B,stroke-width:2px;
+    class A,I start;
+    class B,C measure;
+    class D,E analyze;
+    class F,G,H choice;

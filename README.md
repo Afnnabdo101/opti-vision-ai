@@ -1,121 +1,140 @@
-<div align="center">
+<div dir="rtl" align="center">
 
-<img src="assets/logo/opti-vision-mark.svg" width="112" alt="OPTI VISION AI mark">
+<img src="assets/logo/opti-vision-mark.svg" width="112" alt="شعار OPTI VISION AI">
 
 # OPTI VISION AI
 
-### Intelligent optical measurement, prescription analysis, lens selection, and virtual try-on
+### القياس البصري الذكي وتحليل وصفات النظر واختيار العدسات وتجربتها افتراضيًا
 
-[English](README.md) · [العربية](README_AR.md)
+[العربية](README.md) · [English](README_EN.md)
 
-<img src="assets/banners/opti-vision-hero.png" alt="OPTI VISION AI visual concept" width="100%">
+<img src="assets/banners/opti-vision-hero.png" alt="التصور البصري للمشروع" width="100%">
 
 </div>
 
-> A medical-technology graduation project concept that connects optical measurements and prescription data to clearer eyewear decisions.
+> مشروع تخرج في التقنية الطبية يربط القياسات البصرية ووصفة النظر بقرارات أوضح عند اختيار العدسات والإطارات.
 
-## Product direction
+## اتجاه المنتج
 
-OPTI VISION AI is designed as a guided workflow: measure PD and segment height, review SPH/CYL/AXIS/ADD values, compare lens-index options, explore frame suggestions, and preview a virtual try-on.
+يقدم OPTI VISION AI مسارًا إرشاديًا يبدأ بقياس PD وSegment Height، ثم مراجعة قيم SPH وCYL وAXIS وADD، ومقارنة معاملات انكسار العدسات، واستكشاف الإطارات، ومعاينة تجربة النظارات افتراضيًا.
 
-The visuals in this repository are **interface concepts**. Camera inference, clinical validation, real prescription interpretation, and live virtual try-on are not implemented yet.
+الصور والواجهات داخل المستودع **تصورات تصميمية**. الاستدلال من الكاميرا، والتحقق السريري، وتفسير الوصفات فعليًا، وتجربة النظارات الحية ليست منفذة بعد.
 
-## What the concept covers
+## المجالات الرئيسية
 
-| Area | Direction |
-| --- | --- |
-| Optical measurements | PD and segment-height guidance |
-| Prescription analysis | SPH, CYL, AXIS, and ADD normalization |
-| Lens recommendation | Index, coating, and use-case comparison |
-| Frame suggestions | Face-shape and frame-geometry matching |
-| Virtual try-on | Landmark-aligned eyewear preview concept |
-| Client report | A readable summary of inputs and recommendations |
+- قياس المسافة بين الحدقتين وارتفاع القطعة.
+- تحليل SPH وCYL وAXIS وADD لكل عين.
+- توصية العدسات حسب معامل الانكسار والطلاءات والاستخدام.
+- اقتراح الإطارات حسب شكل الوجه وهندسة الإطار.
+- تصور تجربة النظارات الافتراضية بالاعتماد على معالم الوجه.
+- إنشاء تقرير واضح لبيانات العميل والتوصيات.
 
-![Optical measurement concept](assets/illustrations/optical-measurements.png)
+![تصور القياسات البصرية](assets/illustrations/optical-measurements.png)
 
-## Interface concept
+## هوية الواجهة
 
-![Dashboard concept](assets/screenshots/dashboard-concept.png)
+![تصور لوحة التحكم](assets/screenshots/dashboard-concept.png)
 
-The palette uses deep navy `#071A2B`, clinical cyan `#58E6F2`, optical violet `#8F7CFF`, mint `#B8F28B`, and amber `#FFB86B`. Motion is reserved for focus, measurement progress, and state changes so that the interface remains calm and readable.
+تعتمد الهوية على الكحلي الطبي `#071A2B`، والسماوي `#58E6F2`، والبنفسجي البصري `#8F7CFF`، والنعناعي `#B8F28B`، ولمسة برتقالية `#FFB86B`. تستخدم الحركة لإظهار التركيز والتقدم وتغير الحالة فقط.
 
-## System flow
+## بنية النظام
+
+```mermaid
+flowchart TD
+  A[إدخال الكاميرا أو المستخدم] --> B[تهيئة الرؤية]
+  B --> C[معالم الوجه]
+  B --> D[القياس البصري]
+  E[بيانات الوصفة] --> F[تحليل الوصفة]
+  D --> G[ملف القياسات]
+  F --> H[توصية العدسات]
+  G --> H
+  C --> I[مطابقة شكل الإطار]
+  H --> J[تصور التجربة الافتراضية]
+  I --> J
+  J --> K[تقرير العميل]
+```
+
+المصدر القابل للتعديل: [`assets/diagrams/system-architecture.mmd`](assets/diagrams/system-architecture.mmd).
+
+## القياسات والوصفة
+
+تمثل PD المسافة بين الحدقتين، بينما يمثل Segment Height مرجع الارتفاع من قاعدة الإطار إلى مركز الحدقة. تعتمد القيم على طريقة القياس والإطار المختار.
+
+يدعم النموذج المخطط قيم Sphere وCylinder وAxis وAddition، مع فصل العين اليمنى عن اليسرى، ثم عرض القيم بعد توحيدها قبل التوصية.
+
+## العدسات وتجربة النظارات
+
+تجمع التوصية المستقبلية بين معامل الانكسار والسماكة والطلاءات وأبعاد الإطار والاستخدام. أما تجربة النظارات فتعتمد على معالم الوجه وهندسة الإطار لضبط موضع المعاينة.
+
+![تصور تجربة النظارات](assets/illustrations/virtual-try-on.png)
+
+## الرسوم المتحركة
+
+![حركة المسح البصري](assets/animations/optical-scan.gif)
+
+![حركة تدفق النظام](assets/animations/workflow-pulse.gif)
+
+هذه الحركات خفيفة ومتوافقة مع README في GitHub، ولا تعتمد على JavaScript أو CSS داخل Markdown.
+
+## الأيقونات المتحركة
+
+<div align="center">
+
+<img src="assets/icons/measurement.gif" width="86" alt="أيقونة القياس"> <img src="assets/icons/prescription.gif" width="86" alt="أيقونة الوصفة"> <img src="assets/icons/lens.gif" width="86" alt="أيقونة العدسات"> <img src="assets/icons/frames.gif" width="86" alt="أيقونة الإطارات"> <img src="assets/icons/report.gif" width="86" alt="أيقونة التقرير">
+
+</div>
+
+المصادر الثابتة بصيغة SVG موجودة داخل [`assets/icons`](assets/icons/README.md).
+
+## رحلة المستخدم
 
 ```mermaid
 flowchart LR
-  A[Camera / user input] --> B[Vision preprocessing]
-  B --> C[Face landmarks]
-  B --> D[Optical measurement]
-  E[Prescription fields] --> F[Prescription analysis]
-  D --> G[Measurement profile]
-  F --> H[Lens recommendation]
-  G --> H
-  C --> I[Frame shape matching]
-  H --> J[Virtual try-on concept]
-  I --> J
-  J --> K[Client report]
+    A([بدء]) --> B[التقاط الوجه]
+    B --> C[قياس PD و Segment Height]
+    C --> D[إدخال وصفة النظر]
+    D --> E[تحليل SPH / CYL / AXIS / ADD]
+    E --> F[مقارنة العدسات]
+    F --> G[اقتراح الإطارات]
+    G --> H[تجربة افتراضية]
+    H --> I([تقرير العميل])
+
+    classDef start fill:#58E6F2,stroke:#071A2B,color:#071A2B,stroke-width:2px;
+    classDef measure fill:#8F7CFF,stroke:#071A2B,color:#fff,stroke-width:2px;
+    classDef analyze fill:#B8F28B,stroke:#071A2B,color:#071A2B,stroke-width:2px;
+    classDef choice fill:#FFB86B,stroke:#071A2B,color:#071A2B,stroke-width:2px;
+    class A,I start;
+    class B,C measure;
+    class D,E analyze;
+    class F,G,H choice;
 ```
 
-Editable source: [`assets/diagrams/system-architecture.mmd`](assets/diagrams/system-architecture.mmd).
+المخطط أعلاه هو رسم سير عمل قابل للتعديل، وليس لقطة شاشة. مصدره: [`assets/diagrams/user-journey.mmd`](assets/diagrams/user-journey.mmd).
 
-## Optical measurement
-
-PD represents the distance between pupils. Segment height represents the vertical fitting reference from the frame datum to the pupil center. Both values depend on the fitting method and selected frame.
-
-## Prescription fields
-
-The planned form supports sphere (SPH), cylinder (CYL), axis, and addition (ADD), separated by right and left eye. The review step should show normalized values before any recommendation is displayed.
-
-## Lens recommendation
-
-A future recommendation service can compare refractive index, thickness, coatings, frame dimensions, and intended use. It should explain the factors behind each suggestion instead of returning an opaque score.
-
-## Face analysis and virtual try-on
-
-![Virtual try-on concept](assets/illustrations/virtual-try-on.png)
-
-The concept uses face landmarks to estimate frame placement and proportion. It is a visual direction only; it does not claim a live overlay or clinical accuracy.
-
-## Motion studies
-
-![Optical scan animation](assets/animations/optical-scan.gif)
-
-![Workflow animation](assets/animations/workflow-pulse.gif)
-
-These GIFs are lightweight README-safe motion studies. They illustrate measurement focus and workflow progression without using JavaScript or CSS in GitHub Markdown.
-
-## User journey
-
-![User journey](assets/illustrations/user-journey.png)
-
-## Repository map
+## هيكل المستودع
 
 ```text
-assets/       brand mark, visuals, animations, and editable diagrams
-docs/         product and technical direction
-src/          reserved modules for the executable implementation
-tests/        reserved validation space
-README.md     English project presentation
-README_AR.md  Arabic project presentation
+assets/       الشعار والصور والرسوم المتحركة ومصادر المخططات
+docs/         وثائق المنتج والاتجاه التقني
+src/          مجلدات التنفيذ المخطط لها
+tests/        مساحة الاختبارات المستقبلية
+README.md     العرض الإنجليزي
+README_AR.md  العرض العربي
 ```
 
-No empty feature files are presented as completed code. The source folders will receive implementation modules as they are built.
-
-## Local setup
+## التشغيل
 
 ```bash
 git clone https://github.com/Afnnabdo101/opti-vision-ai.git
 cd opti-vision-ai
 ```
 
-This first milestone is a documentation and interface-concept repository.
+هذه المرحلة مستودع توثيق وتصميم واجهة.
 
-## Team and contact
+## الفريق والتواصل
 
-Project owner: [Afnan Labobo](https://github.com/Afnnabdo101)
+مالك المشروع: [Afnan Labobo](https://github.com/Afnnabdo101)
 
-Contributions should describe the affected optical workflow and include a verification note for any clinical or measurement-related change.
+## الرخصة
 
-## License
-
-Released under the [MIT License](LICENSE).
+المشروع متاح بموجب [رخصة MIT](LICENSE).

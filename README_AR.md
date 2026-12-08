@@ -6,7 +6,7 @@
 
 ### القياس البصري الذكي وتحليل وصفات النظر واختيار العدسات وتجربتها افتراضيًا
 
-[العربية](README_AR.md) · [English](README.md)
+[العربية](README.md) · [English](README_EN.md)
 
 <img src="assets/banners/opti-vision-hero.png" alt="التصور البصري للمشروع" width="100%">
 
@@ -76,9 +76,40 @@ flowchart TD
 
 هذه الحركات خفيفة ومتوافقة مع README في GitHub، ولا تعتمد على JavaScript أو CSS داخل Markdown.
 
+## الأيقونات المتحركة
+
+<div align="center">
+
+<img src="assets/icons/measurement.gif" width="86" alt="أيقونة القياس"> <img src="assets/icons/prescription.gif" width="86" alt="أيقونة الوصفة"> <img src="assets/icons/lens.gif" width="86" alt="أيقونة العدسات"> <img src="assets/icons/frames.gif" width="86" alt="أيقونة الإطارات"> <img src="assets/icons/report.gif" width="86" alt="أيقونة التقرير">
+
+</div>
+
+المصادر الثابتة بصيغة SVG موجودة داخل [`assets/icons`](assets/icons/README.md).
+
 ## رحلة المستخدم
 
-![رحلة المستخدم](assets/illustrations/user-journey.png)
+```mermaid
+flowchart LR
+    A([بدء]) --> B[التقاط الوجه]
+    B --> C[قياس PD و Segment Height]
+    C --> D[إدخال وصفة النظر]
+    D --> E[تحليل SPH / CYL / AXIS / ADD]
+    E --> F[مقارنة العدسات]
+    F --> G[اقتراح الإطارات]
+    G --> H[تجربة افتراضية]
+    H --> I([تقرير العميل])
+
+    classDef start fill:#58E6F2,stroke:#071A2B,color:#071A2B,stroke-width:2px;
+    classDef measure fill:#8F7CFF,stroke:#071A2B,color:#fff,stroke-width:2px;
+    classDef analyze fill:#B8F28B,stroke:#071A2B,color:#071A2B,stroke-width:2px;
+    classDef choice fill:#FFB86B,stroke:#071A2B,color:#071A2B,stroke-width:2px;
+    class A,I start;
+    class B,C measure;
+    class D,E analyze;
+    class F,G,H choice;
+```
+
+المخطط أعلاه هو رسم سير عمل قابل للتعديل، وليس لقطة شاشة. مصدره: [`assets/diagrams/user-journey.mmd`](assets/diagrams/user-journey.mmd).
 
 ## هيكل المستودع
 
