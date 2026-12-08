@@ -1,0 +1,12 @@
+flowchart LR
+  A[Camera / user input] --> B[Vision preprocessing]
+  B --> C[Face landmarks]
+  B --> D[Optical measurement]
+  E[Prescription fields] --> F[Prescription analysis]
+  D --> G[Measurement profile]
+  F --> H[Lens recommendation]
+  G --> H
+  C --> I[Frame shape matching]
+  H --> J[Virtual try-on concept]
+  I --> J
+  J --> K[Client report]
