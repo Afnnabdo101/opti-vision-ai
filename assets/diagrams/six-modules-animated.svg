@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">Optical AI six intelligence modules</title><desc id="d">Six glowing animated modules connected in an optical intelligence network.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08152B"/><stop offset="1" stop-color="#17113D"/></linearGradient>
+<linearGradient id="g" x2="1" y2="1"><stop stop-color="#52E7F5"/><stop offset=".55" stop-color="#9B78FF"/><stop offset="1" stop-color="#FFB36B"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.card{fill:#101F3B;stroke:#5C79B8;stroke-opacity:.55;stroke-width:1.5}.edge{fill:none;stroke:url(#g);stroke-width:2;stroke-dasharray:8 12;animation:dash 12s linear infinite}.orb{animation:float 4s ease-in-out infinite}.p{animation:pulse 2.8s ease-in-out infinite;transform-origin:center}.glow{filter:url(#glow)}
+@keyframes dash{to{stroke-dashoffset:-240}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes pulse{50%{opacity:.45;transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="760" rx="30" fill="url(#bg)"/>
+<g opacity=".18" stroke="#91B7FF"><path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M0 400H1200M0 480H1200M0 560H1200M0 640H1200"/><path d="M80 0V760M160 0V760M240 0V760M320 0V760M400 0V760M480 0V760M560 0V760M640 0V760M720 0V760M800 0V760M880 0V760M960 0V760M1040 0V760M1120 0V760"/></g>
+<text x="600" y="65" text-anchor="middle" fill="#F2F5FF" font-family="Arial,sans-serif" font-size="30" font-weight="700">SIX INTELLIGENCE MODULES</text>
+<text x="600" y="98" text-anchor="middle" fill="#9DB4D9" font-family="Arial,sans-serif" font-size="15">One connected workflow · Human-in-the-loop decision support</text>
+<path class="edge" d="M600 180L300 300L600 430L900 300L600 180M300 300L300 560L600 650L900 560L900 300M600 430V650"/>
+<g class="orb">
+<rect class="card" x="85" y="145" width="300" height="145" rx="20"/><circle class="p glow" cx="135" cy="195" r="20" fill="#55E5F4" opacity=".8"/><text x="175" y="198" fill="#F4F7FF" font-family="Arial" font-size="20" font-weight="700">01 · Prescription</text><text x="115" y="245" fill="#B7C8E8" font-family="Arial" font-size="15">Rx insights &amp; lens matching</text>
+</g>
+<g class="orb" style="animation-delay:.4s">
+<rect class="card" x="815" y="145" width="300" height="145" rx="20"/><circle class="p glow" cx="865" cy="195" r="20" fill="#A184FF"/><text x="905" y="198" fill="#F4F7FF" font-family="Arial" font-size="20" font-weight="700">02 · Face &amp; Frames</text><text x="845" y="245" fill="#B7C8E8" font-family="Arial" font-size="15">Face landmarks &amp; virtual try-on</text>
+</g>
+<g class="orb" style="animation-delay:.8s">
+<rect class="card" x="85" y="365" width="300" height="145" rx="20"/><circle class="p glow" cx="135" cy="415" r="20" fill="#FFB36B"/><text x="175" y="418" fill="#F4F7FF" font-family="Arial" font-size="20" font-weight="700">03 · Engineering</text><text x="115" y="465" fill="#B7C8E8" font-family="Arial" font-size="15">Thickness, weight &amp; fit simulation</text>
+</g>
+<g class="orb" style="animation-delay:1.2s">
+<rect class="card" x="815" y="365" width="300" height="145" rx="20"/><circle class="p glow" cx="865" cy="415" r="20" fill="#55E5F4"/><text x="905" y="418" fill="#F4F7FF" font-family="Arial" font-size="20" font-weight="700">04 · Manufacturing</text><text x="845" y="465" fill="#B7C8E8" font-family="Arial" font-size="15">Pre-production risk prediction</text>
+</g>
+<g class="orb" style="animation-delay:1.6s">
+<rect class="card" x="245" y="555" width="300" height="145" rx="20"/><circle class="p glow" cx="295" cy="605" r="20" fill="#A184FF"/><text x="335" y="608" fill="#F4F7FF" font-family="Arial" font-size="20" font-weight="700">05 · Quality</text><text x="275" y="655" fill="#B7C8E8" font-family="Arial" font-size="15">Visible lens-defect inspection</text>
+</g>
+<g class="orb" style="animation-delay:2s">
+<rect class="card" x="655" y="555" width="300" height="145" rx="20"/><circle class="p glow" cx="705" cy="605" r="20" fill="#FFB36B"/><text x="745" y="608" fill="#F4F7FF" font-family="Arial" font-size="20" font-weight="700">06 · Decision Engine</text><text x="685" y="655" fill="#B7C8E8" font-family="Arial" font-size="15">Explainable final recommendation</text>
+</g>
+<circle cx="600" cy="320" r="68" fill="#1B2854" stroke="url(#g)" stroke-width="3" class="glow"/><text x="600" y="313" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="19" font-weight="700">OPTICAL</text><text x="600" y="340" text-anchor="middle" fill="#73E9F4" font-family="Arial" font-size="24" font-weight="700">AI ✦</text>
+</svg>
