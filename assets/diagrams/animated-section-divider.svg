@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" role="img" aria-label="Animated Optical AI section divider">
+  <defs>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#9B78FF" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#9B78FF"/>
+      <stop offset=".5" stop-color="#52DDEB"/>
+      <stop offset=".75" stop-color="#FFB36B"/>
+      <stop offset="1" stop-color="#FFB36B" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-200%" width="200%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M20 27 H1180" stroke="url(#line)" stroke-width="2" opacity=".8"/>
+  <path d="M20 27 H1180" stroke="url(#line)" stroke-width="1" stroke-dasharray="5 18" opacity=".8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-230" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="600" cy="27" r="5" fill="#52DDEB" filter="url(#glow)">
+    <animate attributeName="r" values="3;7;3" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".65;1;.65" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="27" r="13" fill="none" stroke="#9B78FF" stroke-width="1" opacity=".5">
+    <animate attributeName="r" values="7;18;7" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".5;0;.5" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="#FFB36B"><circle cx="190" cy="27" r="2"/><circle cx="1010" cy="27" r="2"/></g>
+  <style>@media (prefers-reduced-motion: reduce) { animate { display:none } }</style>
+</svg>
