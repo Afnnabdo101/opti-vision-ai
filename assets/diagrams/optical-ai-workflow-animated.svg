@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Optical AI workflow</title><desc id="d">Animated workflow from customer record to final optical recommendation.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08172c"/><stop offset="1" stop-color="#17153a"/></linearGradient><linearGradient id="line" x2="1"><stop stop-color="#55e8f4"/><stop offset=".55" stop-color="#9878ff"/><stop offset="1" stop-color="#ffad70"/></linearGradient></defs>
+<style>.path{stroke-dasharray:12 12;animation:move 8s linear infinite}.node{animation:breathe 3s ease-in-out infinite}.node:nth-of-type(2){animation-delay:.4s}.node:nth-of-type(3){animation-delay:.8s}.node:nth-of-type(4){animation-delay:1.2s}.node:nth-of-type(5){animation-delay:1.6s}@keyframes move{to{stroke-dashoffset:-240}}@keyframes breathe{50%{opacity:.55;transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/><path class="path" d="M130 130H1070" stroke="url(#line)" stroke-width="5" fill="none"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#fff" font-size="20">
+<g class="node"><circle cx="130" cy="130" r="52" fill="#102747" stroke="#55e8f4" stroke-width="3"/><text x="130" y="138">👤</text><text x="130" y="220" font-size="17">ملف العميل</text></g>
+<g class="node"><circle cx="365" cy="130" r="52" fill="#102747" stroke="#9878ff" stroke-width="3"/><text x="365" y="138">👓</text><text x="365" y="220" font-size="17">الوصفة والعدسات</text></g>
+<g class="node"><circle cx="600" cy="130" r="52" fill="#102747" stroke="#ffad70" stroke-width="3"/><text x="600" y="138">📐</text><text x="600" y="220" font-size="17">المحاكاة</text></g>
+<g class="node"><circle cx="835" cy="130" r="52" fill="#102747" stroke="#55e8f4" stroke-width="3"/><text x="835" y="138">🔬</text><text x="835" y="220" font-size="17">فحص الجودة</text></g>
+<g class="node"><circle cx="1070" cy="130" r="52" fill="#102747" stroke="#9878ff" stroke-width="3"/><text x="1070" y="138">✅</text><text x="1070" y="220" font-size="17">التوصية النهائية</text></g>
+</g></svg>
