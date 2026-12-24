@@ -170,6 +170,6 @@
 
 **صناعة تجربة بصرية أذكى، خطوة بخطوة.**
 
-Made with 💜 for better optical workflows.
+Built with ✨ for smarter optical workflows.
 
 </div>
