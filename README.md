@@ -1,7 +1,5 @@
 <div dir="rtl" align="center">
 
-<img src="assets/logo/opti-vision-animated.gif" width="104" alt="شعار Optical AI">
-
 # OPTICAL AI
 
 ### منصة ذكية لدعم أخصائيي البصريات في الوصفات والعدسات والإطارات وجودة التصنيع
