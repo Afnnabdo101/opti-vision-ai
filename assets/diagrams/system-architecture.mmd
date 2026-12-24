@@ -1,12 +1,15 @@
-flowchart LR
-  A[Camera / user input] --> B[Vision preprocessing]
-  B --> C[Face landmarks]
-  B --> D[Optical measurement]
-  E[Prescription fields] --> F[Prescription analysis]
-  D --> G[Measurement profile]
-  F --> H[Lens recommendation]
-  G --> H
-  C --> I[Frame shape matching]
-  H --> J[Virtual try-on concept]
-  I --> J
-  J --> K[Client report]
+flowchart TD
+  A[Patient profile + prescription] --> M1[1. Prescription analysis & lens recommendation]
+  A --> M2[2. Face analysis & frame fit]
+  M2 --> V[Live 2D virtual try-on]
+  M1 --> M3[3. Lens engineering simulation]
+  M2 --> M3
+  M3 --> M4[4. Manufacturing risk prediction]
+  M4 --> P[Manufacturing]
+  P --> M5[5. Lens quality inspection]
+  M1 --> M6[6. Explainable decision engine]
+  M2 --> M6
+  M3 --> M6
+  M4 --> M6
+  M5 --> M6
+  M6 --> R[Optical professional review + client report]
